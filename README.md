@@ -1,4 +1,4 @@
-# 🌦️ Airflow Weather ETL Pipeline
+#Airflow Weather ETL Pipeline
 
 ##Overview
 
