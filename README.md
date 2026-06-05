@@ -162,5 +162,5 @@ docker compose up -d
 ## Author
 
 **Divya Palanikumar**
-Analytics Engineer | ex-Senior SQE (10 years)
+Analytics Engineer | ex-Senior SQE (8 years)
 [GitHub](https://github.com/Divya-0709) · [Email](mailto:palanikumardivya92@gmail.com)
